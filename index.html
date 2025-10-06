@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🛡️ Ransomware Builder Simulator</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #eee;
+      padding: 40px;
+      margin: 0;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: rgba(0, 0, 0, 0.3);
+      border-radius: 16px;
+      padding: 30px;
+      box-shadow: 0 0 30px rgba(0,0,0,0.5);
+    }
+
+    h1, h3 {
+      text-align: center;
+      color: #00f2ff;
+    }
+
+    input[type="text"], button {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: none;
+      font-size: 1rem;
+    }
+
+    input {
+      background: #1c1c1c;
+      color: #fff;
+      border: 1px solid #333;
+    }
+
+    button {
+      background: #00f2ff;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #00c9d9;
+    }
+
+    .progress {
+      background: #333;
+      border-radius: 8px;
+      overflow: hidden;
+      height: 25px;
+      margin-bottom: 10px;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(to right, #ff416c, #ff4b2b);
+      transition: width 0.5s ease-in-out;
+    }
+
+    .ransom-note, #status, #threatResult, #chatOutput {
+      background: #111;
+      padding: 15px;
+      border-radius: 8px;
+      margin-top: 10px;
+      white-space: pre-wrap;
+    }
+
+    .section {
+      margin-bottom: 40px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1></h1>
+    <div class="container">
+    <h1>💀 Ransomware Builder Simulator</h1>
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>File Encryption</title>
+  <style>
+    #progressContainer {
+      width: 300px;
+      border: 1px solid #444;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+    #progressBar {
+      height: 25px;
+      background: limegreen;
+      width: 0%;
+      transition: width 0.3s;
+    }
+  </style>
+</head>
+<body>
+
+<h3>File Encrypt/Decrypt Demo</h3>
+
+<div id="progressContainer">
+  <div id="progressBar"></div>
+</div>
+<p id="status">Ready</p>
+
+<input type="file" id="fileInput" multiple>
+<br><br>
+
+<button onclick="startEncryption()">Encrypt Files</button>
+<button onclick="startDecryption()">Decrypt Files</button>
+<br><br>
+
+<label>Exported/Imported Key (base64):</label><br>
+<input type="text" id="keyInput" placeholder="Paste exported key here">
+<br>
+<button onclick="exportKey()">Export Key</button>
+<button onclick="importKey()">Import Key</button>
+
+
+
+
+</body>
+</html>
+
+
+     <!-- 🔹 Threat Intelligence Section -->
+    <div class="section">
+      <h3>🧠 Threat Intelligence Check</h3>
+      <input type="text" id="ipLookup" placeholder="Enter IP address">
+      <button onclick="lookupThreat()">Check IP Threat</button>
+      <div id="threatResult"></div>
+    </div>
+  </div>
+
+ <div class="section">
+  <h3>💬 Ask CyberBot</h3>
+  <input type="text" id="chatInput" placeholder="Ask about ransomware...">
+  <button onclick="chatResponse()">Ask</button>
+
+  <div id="chatOutput" 
+       style="border: 1px solid #ccc; padding: 10px; margin-top: 10px; height: 200px; overflow-y: auto;">
+  </div>
+</div>
+
+<!-- Link chatbot script -->
+<script src="script/chatbot.js"></script>
+
+
+  <div class="section">
+      <h3>📄 Generate Ransom Note</h3>
+      <input type="text" id="victimName" placeholder="Victim Name">
+      <input type="text" id="amount" placeholder="Amount Demanded">
+      <input type="text" id="deadline" placeholder="Deadline">
+      <button onclick="generateNote()">Generate Note</button>
+      <div class="ransom-note" id="noteDisplay"></div>
+    </div>
+
+   
+
+  
+
+  <!-- ✅ Include Script -->
+  <script src="script/threatLookup.js"></script>
+ <script src="script/encryption.js"></script>
+<script src="script/ransomNote.js"></script>
+
+  
+
+</body>
+</html>
+
